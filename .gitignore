@@ -1,0 +1,47 @@
+# Build & compiler outputs
+build/
+dist/
+out/
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.axf
+*.crf
+*.d
+*.dep
+*.lnp
+
+# Python / Node / local environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*~
+
+# EDA temporary / backup files
+History/
+__Previews/
+*.SchDocPreview
+*.PcbDocPreview
+*.PrjPcbStructure
+*.log
+
+# Secrets & local configs (public repo safety)
+.env
+.env.*
+*.pem
+*.key
+secrets.*
